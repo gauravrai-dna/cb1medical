@@ -156,11 +156,11 @@ details p{margin-top:14px;color:var(--muted);max-width:640px}
 footer{background:#344641;color:#e3e8e7;padding:64px 0 36px;font-size:.9rem}
 footer a{color:#fff;text-decoration:none;border-bottom:1px dashed rgba(255,255,255,.5)}
 footer p{margin-bottom:18px}
-footer strong{color:#fff}
-.foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:56px}
+footer strong{color:#fff}.cqc-text{max-width:400px}
+.foot-grid{display:grid;grid-template-columns:.8fr 1.1fr .9fr;gap:56px}
 .foot-logo{height:36px;filter:brightness(0) invert(1);margin-bottom:30px}
 footer h4{font-family:'Josefin Sans',sans-serif;font-size:1.25rem;font-weight:500;color:#fff;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,.2);margin-bottom:22px}
-.cqc-links a{display:block;margin-bottom:12px}.socials{display:flex;gap:16px;margin-top:6px}.socials a{border:0;color:#fff;opacity:.85;transition:opacity .2s,transform .2s}.socials a:hover{opacity:1;transform:translateY(-2px)}
+.cqc-links a{display:block;margin-bottom:12px}.socials{display:flex;flex-direction:column;gap:14px;margin-bottom:24px}.socials a{border:0;color:#fff;opacity:.85;display:inline-flex;align-items:center;gap:12px;width:max-content;transition:opacity .2s,transform .2s}.socials a:hover{opacity:1;transform:translateX(3px)}
 .legal{border:1px solid rgba(255,255,255,.15);background:rgba(255,255,255,.04);border-radius:12px;padding:22px 26px;margin:24px 0 36px}
 .legal h4{border:0;padding:0;margin-bottom:8px;font-size:1.1rem}
 .legal p{margin:0;font-size:.82rem;opacity:.85}
@@ -168,7 +168,8 @@ footer h4{font-family:'Josefin Sans',sans-serif;font-size:1.25rem;font-weight:50
 .accred{display:flex;gap:28px;align-items:center;flex-wrap:wrap;opacity:.85}
 .accred span{font-family:'Josefin Sans',sans-serif;font-size:.85rem;line-height:1.2}
 .accred small{display:block;font-size:.6rem}
-.accred b{font-size:1.3rem;font-style:italic;border:2px solid #fff;padding:0 6px;margin-right:6px}
+.accred .nhs{display:inline-flex;align-items:center;gap:8px}.accred .nhs>span{font-family:'Josefin Sans',sans-serif;font-weight:300;font-size:.78rem;letter-spacing:.04em;line-height:1.2}.accred .nhs img{height:26px;width:auto;display:block;filter:grayscale(1) brightness(1.6) contrast(.9);opacity:.85}
+
 .wa{position:fixed;right:24px;bottom:24px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:70;border:0;transition:transform .2s}
 .wa:hover{transform:scale(1.08)}
 @media (max-width:900px){.simon-grid{grid-template-columns:1fr;gap:28px}.hero{padding:70px 0 40px}.hero::before{background:rgba(20,24,22,.7)}.step::after{display:none}.faq-grid{grid-template-columns:1fr;gap:32px}.faq-intro{position:static}.foot-grid{grid-template-columns:1fr;gap:20px}.wa{bottom:96px}}
@@ -179,7 +180,7 @@ footer h4{font-family:'Josefin Sans',sans-serif;font-size:1.25rem;font-weight:50
   .steps,.price-grid,.review-grid{grid-template-columns:1fr}
   .cond-grid,.strip-grid{grid-template-columns:repeat(2,1fr)}
   .nav-phone{display:none}
-  section{padding:60px 0}
+  section{padding:40px 0}.simon{padding-bottom:24px}.trust{padding-top:24px}
   .mobile-cta{display:block;position:fixed;left:0;right:0;bottom:0;padding:12px 16px;background:#fff;box-shadow:0 -4px 16px rgba(0,0,0,.1);z-index:60}
   .mobile-cta .btn{width:100%;text-align:center}
   body{padding-bottom:84px}
@@ -366,18 +367,18 @@ END HERO -->
       </div>
     </div>
     <div class="review-tabs">
-      <button class="tab" data-f="google">Google</button>
+      <button class="tab active" data-f="google">Google</button>
       <button class="tab" data-f="trustpilot">Trustpilot</button>
-      <button class="tab active" data-f="all">All reviews</button>
+      <button class="tab" data-f="all">All reviews</button>
     </div>
     <!-- TODO: replace sample reviews below with real, verified reviews (or embed the official Google / Trustpilot widgets). -->
     <div class="review-grid">
       <div class="review" data-s="google"><div class="who"><div><strong>Sarah M.</strong><small>Google review</small></div></div><span class="stars">★★★★★</span><p>From start to finish the team were so professional and caring. My consultant really listened and explained everything clearly.</p><div class="src">Posted on Google</div></div>
       <div class="review" data-s="google"><div class="who"><div><strong>Karen L.</strong><small>Google review</small></div></div><span class="stars">★★★★★</span><p>The booking process was simple and the clinic kept me updated at every step. Can't recommend them enough.</p><div class="src">Posted on Google</div></div>
       <div class="review" data-s="google"><div class="who"><div><strong>Emma W.</strong><small>Google review</small></div></div><span class="stars">★★★★★</span><p>Switched from another clinic and so glad I did. Better communication, lower costs and a consultant who actually explains things.</p><div class="src">Posted on Google</div></div>
-      <div class="review" data-s="trustpilot"><div class="who"><div><strong>James T.</strong><small>Trustpilot review</small></div></div><span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><p>Easy online process and genuinely affordable. Follow-ups are free, which made a huge difference compared to other clinics I looked at.</p><div class="src">Posted on Trustpilot</div></div>
-      <div class="review" data-s="trustpilot"><div class="who"><div><strong>David R.</strong><small>Trustpilot review</small></div></div><span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><p>As a veteran my first consultation was free. Staff were respectful, understanding and easy to reach.</p><div class="src">Posted on Trustpilot</div></div>
-      <div class="review" data-s="trustpilot"><div class="who"><div><strong>Mark P.</strong><small>Trustpilot review</small></div></div><span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><p>Quick, friendly and no judgement. The patient portal is simple to use and the support team answer questions fast.</p><div class="src">Posted on Trustpilot</div></div>
+      <div class="review hidden" data-s="trustpilot"><div class="who"><div><strong>James T.</strong><small>Trustpilot review</small></div></div><span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><p>Easy online process and genuinely affordable. Follow-ups are free, which made a huge difference compared to other clinics I looked at.</p><div class="src">Posted on Trustpilot</div></div>
+      <div class="review hidden" data-s="trustpilot"><div class="who"><div><strong>David R.</strong><small>Trustpilot review</small></div></div><span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><p>As a veteran my first consultation was free. Staff were respectful, understanding and easy to reach.</p><div class="src">Posted on Trustpilot</div></div>
+      <div class="review hidden" data-s="trustpilot"><div class="who"><div><strong>Mark P.</strong><small>Trustpilot review</small></div></div><span class="tp-stars"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></span><p>Quick, friendly and no judgement. The patient portal is simple to use and the support team answer questions fast.</p><div class="src">Posted on Trustpilot</div></div>
     </div>
     <div class="center" style="margin-top:44px"><a class="btn" href="https://patient.cb1medical.com/login">Check Your Eligibility</a></div>
   </div>
@@ -434,32 +435,25 @@ END PRICING -->
       <div>
         <img src="assets/cb1-logo.svg" alt="CB1 Medical" class="foot-logo">
         <p><strong>CB1 Medical Ltd</strong><br>Office phone support: <a href="tel:01162731233">0116 273 1233</a><br>Email inquiries: <a href="mailto:enquiries@cb1medical.com">enquiries@cb1medical.com</a></p>
-        <p><strong>Registered Office Address:</strong><br>73 Cornhill, London, United Kingdom, EC3V 3QQ</p>
-        <p><strong>Clinic / Physical Office Address:</strong><br>5 Cross Street, Hathern, Leicestershire, LE12 5LB</p>
-        <div class="socials">
-          <a href="https://www.facebook.com/profile.php/?id=100093022749503" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
-          <a href="https://www.instagram.com/CB1Medical/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
-          <a href="https://www.linkedin.com/company/cb1medical" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3a3.1 3.1 0 0 1 2.8-1.5c3 0 3.6 2 3.6 4.6V19z"/></svg></a>
-          <a href="https://wa.me/441162731233" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg></a>
-        </div>
-      </div>
-      <div>
-        <h4>Dispensing Pharmacy</h4>
-        <p><strong>Dispensing Pharmacy Partner:</strong><br>CB1 Pharmacy Limited</p>
-        <p><strong>GPhC Registration Number:</strong><br>9012974</p>
-        <p><strong>Pharmacy Address:</strong><br>19-21 Main Street, Evington, Leicester, LE5 6DN</p>
-        <p><strong>Superintendent Pharmacist:</strong><br>Muhammad Irfan Abdulla<br>(Pharmacist Registration Number: 2221267)</p>
+        <p class="hours"><strong>Opening Hours:</strong><br>Monday to Friday, 9am to 5pm</p>
       </div>
       <div>
         <h4>CQC Framework</h4>
-        <p>CB1 Medical clinic operations are fully registered and monitored by the Care Quality Commission (CQC) in the United Kingdom.</p>
-        <p>Click to view CQC credentials:</p>
-        <p class="cqc-links"><a href="https://www.cqc.org.uk/provider/1-12789410247" target="_blank" rel="noopener">&#128279; Care Quality Commission Provider ID: 1-12789410247</a><a href="https://www.cqc.org.uk/location/1-26554291527" target="_blank" rel="noopener">&#128279; CQC Clinic Location ID: 1-26554291527</a></p>
+        <p class="cqc-text">CB1 Medical clinic operations are fully registered and monitored by the Care Quality Commission (CQC) in the United Kingdom.</p>
+      </div>
+      <div>
+        <h4>Connect With Us</h4>
+        <div class="socials">
+          <a href="https://www.facebook.com/profile.php/?id=100093022749503" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg><span>Facebook</span></a>
+          <a href="https://www.instagram.com/CB1Medical/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>Instagram</span></a>
+          <a href="https://www.linkedin.com/company/cb1medical" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M20.4 2H3.6A1.6 1.6 0 0 0 2 3.6v16.8A1.6 1.6 0 0 0 3.6 22h16.8a1.6 1.6 0 0 0 1.6-1.6V3.6A1.6 1.6 0 0 0 20.4 2zM8 19H5V9.5h3V19zM6.5 8.2a1.7 1.7 0 1 1 0-3.5 1.7 1.7 0 0 1 0 3.5zM19 19h-3v-4.6c0-1.1 0-2.5-1.5-2.5s-1.8 1.2-1.8 2.4V19h-3V9.5h2.9v1.3a3.1 3.1 0 0 1 2.8-1.5c3 0 3.6 2 3.6 4.6V19z"/></svg><span>LinkedIn</span></a>
+          <a href="https://wa.me/441162731233" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9s-.5-.1-.7.1-.8.9-.9 1.1-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.3zM12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zM12 0a12 12 0 0 0-10.3 18L0 24l6.2-1.6A12 12 0 1 0 12 0z"/></svg><span>WhatsApp</span></a>
+        </div>
       </div>
     </div>
     <div class="legal"><h4>Legal Disclaimer Note</h4><p>Appointments are for private clinical evaluations only. Consultations do not guarantee a prescription. We are a private clinical consultation service booking appointments.</p></div>
     <div class="foot-bottom">
-      <div class="accred"><span><small>Regulated by</small>Care Quality Commission</span><span><b>NHS</b> Data Security Compliant</span><span>Cyber Essentials</span><span><small>Registered with</small>GPhC</span></div>
+      <div class="accred"><span><small>Regulated by</small>Care Quality Commission</span><span class="nhs"><img src="assets/nhs-logo.png" alt="NHS" width="92" height="38"><span>NHS Data<br>Security Compliant</span></span><span>Cyber Essentials</span><span><small>Registered with</small>GPhC</span></div>
       <div>&copy; Copyright 2026 | CB1 Medical Ltd. All rights reserved.</div>
     </div>
   </div>
